@@ -1,0 +1,1 @@
+python send_whatsapp_web.py --numbers numbers.txt --message-file message.txt --country +91 --sleep 0.7 --jitter 0.3 --per-send-timeout 10
